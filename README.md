@@ -26,3 +26,12 @@ python main.py
 ## Автор
 
 Морозюк Давид
+
+## Приклад роботи
+
+```
+> python utils/converter.py
+10 km = 10000.0 m
+180 cm = 5.91 ft
+25 °C = 77.0 °F
+```
